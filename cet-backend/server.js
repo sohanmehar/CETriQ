@@ -103,4 +103,8 @@ if (require.main === module) {
   app.listen(PORT, () => console.log(`🚀 Server running smoothly on port ${PORT}`));
 }
 
+app.get('/', (req, res) => {
+  res.json({ status: 'OK', service: 'CETriQ API is running' });
+});
+
 module.exports = app;
