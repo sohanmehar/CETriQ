@@ -132,7 +132,6 @@ CAP PDFs & colleges.xlsx
 
 ## Environment Variables
 
-> Never commit real `.env` files, API keys, passwords, or database URIs.
 
 ### Backend (`cet-backend/.env`)
 
