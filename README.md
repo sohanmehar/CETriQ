@@ -132,7 +132,6 @@ CAP PDFs & colleges.xlsx
 
 ## Environment Variables
 
-
 ### Backend (`cet-backend/.env`)
 
 | Variable | Required | Description |
